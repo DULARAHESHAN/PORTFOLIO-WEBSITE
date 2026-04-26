@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Dulara Heshan</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-icon">D</span>
+        Dulara Heshan
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html" class="nav-cta active">Contact</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <div class="page">
+      <div class="page-header">
+        <h1>Contact</h1>
+        <p>Have a question or want to work together? Feel free to reach out.</p>
+      </div>
+
+      <div class="contact-wrapper">
+
+        <div class="contact-info">
+          <h2>Get in Touch</h2>
+          <p>Fill in the form and I'll get back to you as soon as I can. You can also reach me directly by email.</p>
+
+          <div class="contact-detail">
+            <span class="icon">✉️</span>
+            <a href="mailto:specialworks056@gmail.com">specialworks056@gmail.com</a>
+          </div>
+          <div class="contact-detail">
+            <span class="icon">🌐</span>
+            <a href="https://medium.com/@specialworks056" target="_blank" rel="noopener">
+              medium.com/@specialworks056
+            </a>
+          </div>
+          <div class="contact-detail">
+            <span class="icon">📍</span>
+            <span>University of Moratuwa, Sri Lanka</span>
+          </div>
+        </div>
+
+        <div class="contact-form-box">
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Your name" autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="your@email.com" autocomplete="email" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="What is this about?" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" placeholder="Write your message here…"></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Send Message</button>
+          </form>
+
+          <div class="success-msg" id="successMsg">
+            ✅ Message sent successfully!
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Dulara Heshan &nbsp;·&nbsp;
+      <a href="mailto:specialworks056@gmail.com">specialworks056@gmail.com</a>
+    </p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
